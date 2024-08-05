@@ -12,7 +12,7 @@
 ### 도메인 이름 결정
    
     - 메인 페이지 - main
-    - 회원 - membersum
+    - 회원 - member
     - 관리자 - admin
     - 예약/결제 - reserve
     - 매장 상세 - detail
