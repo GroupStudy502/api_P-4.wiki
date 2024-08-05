@@ -1,1 +1,67 @@
-Welcome to the P-4_WebProject_api wiki!
+## ✅도메인 분류
+1. 회원 - 회원가입(관심지역 설정), 로그인, 이메일 전송(회원가입 인증, 비밀번호 초기화)
+마이페이지 - 회원정보 수정, 찜한 내역, 리뷰 작성
+2. 메인 페이지 - 상단 메뉴, 관심지역, 검색, 배너, 음식 카테고리
+매장 목록 페이지
+3. 매장 정보 - 지도 API, 메뉴, 리뷰 조회(사진 업로드), 찜하기
+4. 예약, 결제 페이지 - 예약내역
+
+5. 메뉴 추천(AI) 페이지
+/ 5-2. 관리자 - 회원 관리, 리뷰 관리
+
+### 도메인 이름 결정
+   
+    - 메인 페이지 - main
+    - 회원 - membersum
+    - 관리자 - admin
+    - 예약/결제 - reserve
+    - 매장 상세 - detail
+
+## ✅서버 별 할당값
+접속 도메인 : jeommechu.xyz
+
+- 민혁
+   - ADMIN 서버 
+   - 13.125.102.94:3002
+
+   - ORACLE 서버
+   - 13.125.102.94:1521
+     - system/oracle
+     - JMT/oracle
+
+
+- 정인
+
+  - API 서버 : 43.202.80.182:3001
+
+
+- 수민
+
+  - 젠킨스 서버(http://jenkins.jeommechu.xyz:8080/login?from=%2F) : 54.180.14.104:8080
+    - 아이디 : admin
+    - 비밀번호 : _aA123456
+
+- 혜진
+
+  - 컨피그 서버(3100), 유레카 서버(3101), 게이트웨이(3000)
+  - 엔진엑스
+
+  - 13.124.204.160
+
+## ✅환경 변수
+- gateway 서버 환경변수
+```text
+configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;hostname=localhost
+```
+- eureka 서버 환경변수
+```text
+configServerUrl=http://jeommechu.xyz:3100
+```
+- admin 서버 환경변수
+```text
+configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;file.path=D:/uploads;spring.profiles.active=dev;hostname=localhost
+```
+- api 서버 환경변수
+```text
+configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;jwtSecret=YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MxMTExMTExMTExMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMTQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NA==;jwtValidSeconds=3600;spring.profiles.active=dev;hostname=localhost
+```
