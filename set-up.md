@@ -51,7 +51,7 @@
 ## ✅환경 변수
 - gateway 서버 환경변수
 ```text
-configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;hostname=localhost
+configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;hostname=localhost;spring.profiles.active=dev
 ```
 - eureka 서버 환경변수
 ```text
