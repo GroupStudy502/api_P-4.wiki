@@ -63,7 +63,11 @@ configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;d
 ```
 - api 서버 환경변수
 ```text
-configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;jwtSecret=YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MxMTExMTExMTExMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMTQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NA==;jwtValidSeconds=3600;spring.profiles.active=dev;hostname=localhost
+configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;hostname=localhost;jwtSecret=YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MxMTExMTExMTExMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMTQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NA==;jwtValidSeconds=3600;spring.profiles.active=dev;ddl.auto=update
+```
+- ai 서버 환경변수
+```text
+configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;gemini.projectId=reliable-mender-432102-g8;hostname=localhost;openAiKey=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
 ```
 
 ## ✅각 서버 localhost 연결
