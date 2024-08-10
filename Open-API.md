@@ -19,3 +19,7 @@
    - [카카오 Map api](https://apis.map.kakao.com/web/)
 
 ### 3. open AI API
+   - https://platform.openai.com/api-keys
+   - [대안 챗봇 git_hub](https://github.com/hyunwoongko/kochat)
+
+
