@@ -59,7 +59,7 @@ configServerUrl=http://jeommechu.xyz:3100
 ```
 - admin 서버 환경변수
 ```text
-configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;file.path=D:/uploads;hostname=localhost;spring.profiles.active=dev;redis.host=13.125.102.94;redis.port=6379
+configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;file.path=D:/uploads;hostname=localhost;spring.profiles.active=dev;redis.host=13.125.102.94;redis.port=6379;ddl.auto=update
 ```
 - api 서버 환경변수
 ```text
