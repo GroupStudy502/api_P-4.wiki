@@ -73,3 +73,8 @@ configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;gemin
 ## ✅각 서버 localhost 연결
 - eureka 
    - http://localhost:3101/
+
+- admin 페이지 확인
+   - http://localhost:3000(게이트웨이)/admin?token=로그인 토큰값입력
+   - http://localhost:3000/admin/config/api
+
