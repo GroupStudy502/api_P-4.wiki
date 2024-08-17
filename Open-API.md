@@ -19,7 +19,6 @@
    - [카카오 Map api](https://apis.map.kakao.com/web/)
 
 ### 3. open AI API
-   - https://platform.openai.com/api-keys
-   - [대안 챗봇 git_hub](https://github.com/hyunwoongko/kochat)
+   - [ai 모델](https://api-inference.huggingface.co/models/mistralai/Mistral-Nemo-Instruct-2407/v1/chat/completions)
 
 
