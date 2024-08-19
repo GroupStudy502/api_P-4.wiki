@@ -70,6 +70,11 @@ configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;d
 configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;gemini.projectId=reliable-mender-432102-g8;hostname=localhost;openAiKey=개인이 발급받은 키
 ```
 
+- email 서버 환경변수
+```text
+configServerUrl=http://localhost:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;hostname=localhost;mail.password=본인이메일비밀번호;mail.username=본인이메일@gmail.com;redis.host=13.125.102.94;redis.port=6379;secretKey=1234
+```
+
 ## ✅각 서버 localhost 연결
 - eureka 
    - http://localhost:3101/
