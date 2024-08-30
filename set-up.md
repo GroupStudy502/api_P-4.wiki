@@ -57,19 +57,18 @@
 ## ✅환경 변수
 - gateway 서버 환경변수
 ```text
-configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;hostname=localhost;spring.profiles.active=dev
-```
+configServerUrl=http://jeommechu.xyz:3100;eurekaHost=http://localhost:3101;hostname=localhost;java.net.preferlp4Stack=true;spring.profiles.active=dev```
 - eureka 서버 환경변수
 ```text
 configServerUrl=http://jeommechu.xyz:3100
 ```
 - admin 서버 환경변수
 ```text
-configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;eurekaHost=http://localhost:3101;file.path=D:/uploads;hostname=localhost;spring.profiles.active=dev;redis.host=13.125.102.94;redis.port=6379;ddl.auto=update;secret=1234
+configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;ddl.auto=update;eurekaHost=http://localhost:3101;file.path=D:/uploads;hostname=localhost;redis.host=13.125.102.94;redis.port=6379;secret=1234;spring.profiles.active=dev
 ```
 - api 서버 환경변수
 ```text
-configServerUrl=http://jeommechu.xyz:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;ddl.auto=update;eurekaHost=http://localhost:3101;hostname=localhost;jwtSecret=YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MxMTExMTExMTExMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMTQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NA==;jwtValidSeconds=3600;spring.profiles.active=dev;fileUpload.path=D:/uploads;secret=1234;redis.host=13.125.102.94;redis.port=6379
+configServerUrl=http://localhost:3100;db.host=localhost;db.password=oracle;db.port=1521;db.username=JMT;ddl.auto=update;eurekaHost=http://localhost:3101;fileUpload.path=D:/uploads;hostname=localhost;jwtSecret=YWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MxMTExMTExMTExMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMTQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NA==;jwtValidSeconds=3600;redis.host=13.125.102.94;redis.port=6379;secret=1234;spring.profiles.active=dev
 ```
 - ai 서버 환경변수
 ```text
